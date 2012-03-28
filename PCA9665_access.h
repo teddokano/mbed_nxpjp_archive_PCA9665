@@ -2,7 +2,7 @@
  *
  *  @author  Akifumi (Tedd) OKANO, NXP Semiconductors
  *  @version 1.0
- *  @date    26-Mar-2011
+ *  @date    26-Mar-2012
  *
  *  Released under the MIT License: http://mbed.org/license/mit
  *
