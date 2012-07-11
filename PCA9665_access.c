@@ -1,8 +1,8 @@
 /** A sample code for "mini board PCU9669/PCA9665"
  *
  *  @author  Akifumi (Tedd) OKANO, NXP Semiconductors
- *  @version 1.0
- *  @date    26-Mar-2012
+ *  @version 1.1
+ *  @date    11-Jul-2012
  *
  *  Released under the MIT License: http://mbed.org/license/mit
  *
